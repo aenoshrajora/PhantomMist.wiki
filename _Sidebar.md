@@ -14,7 +14,7 @@
 * [Targets](https://github.com/aenoshrajora/PhantomMist/wiki/Usage_Tarets)
 * [Domain](https://github.com/aenoshrajora/PhantomMist/wiki/Usage_Domain)
 
-### [spdb Usage](https://github.com/aenoshrajora/PhantomMist/wiki/Usage_spdb)
+### [pmdb Usage](https://github.com/aenoshrajora/PhantomMist/wiki/Usage_pmdb)
 
 
 
